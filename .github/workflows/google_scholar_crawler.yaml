@@ -1,0 +1,51 @@
+name: Get Citation Data
+
+on:
+  page_build:
+  schedule:
+    - cron: '0 8 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: google_scholar_crawler/requirements.txt
+
+      - name: Install requirements
+        run: python -m pip install -r google_scholar_crawler/requirements.txt
+
+      - name: Verify crawler dependencies
+        working-directory: google_scholar_crawler
+        run: |
+          python -m pip check
+          python -c "import main"
+
+      - name: Fetch citation data
+        env:
+          GOOGLE_SCHOLAR_ID: ${{ secrets.GOOGLE_SCHOLAR_ID }}
+        working-directory: google_scholar_crawler
+        run: python main.py
+
+      - name: Publish citation data
+        working-directory: google_scholar_crawler/results
+        run: |
+          git init
+          git config --local user.name "${GITHUB_ACTOR}"
+          git config --local user.email "${GITHUB_ACTOR}@users.noreply.github.com"
+          git add *.json
+          git commit -m "Updated Citation Data" || exit 0
+          git branch -M google-scholar-stats
+          git remote add origin "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${GITHUB_REPOSITORY}.git"
+          git push origin google-scholar-stats --force

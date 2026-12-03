@@ -1,0 +1,6 @@
+{% if site.google_scholar_stats_use_cdn %}
+{% assign scholar_url = 'https://cdn.jsdelivr.net/gh/' | append: site.repository | append: '@google-scholar-stats/gs_data.json' %}
+{% else %}
+{% assign scholar_url = 'https://raw.githubusercontent.com/' | append: site.repository | append: '/google-scholar-stats/gs_data.json' %}
+{% endif %}
+<script src="{{ '/assets/js/scholar-stats.js' | relative_url }}" data-scholar-stats-url="{{ scholar_url }}" defer></script>

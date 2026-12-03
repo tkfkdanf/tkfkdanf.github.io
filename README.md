@@ -1,70 +1,21 @@
-# Online CV for Researchers (Jekyll)
+# tkfkdanf.github.io
 
-**Live:** https://tkfkdanf.github.io
+Geonhyeong Park's academic homepage.
 
-대학원생·연구자를 위한 한 페이지짜리 온라인 CV 템플릿입니다.
-[sharu725/online-cv](https://github.com/sharu725/online-cv)에서 아이디어를 얻어 새로 만들었고,
-내용은 `_data/data.yml` 파일 하나만 고치면 됩니다. GitHub Pages로 무료 배포됩니다.
+Built on [WowPage](https://github.com/selen-suyue/selen-suyue.github.io) / AcadHomepage
+(design adapted from kimsure.github.io, MIT License).
 
-## 구성
-- **왼쪽 프로필 카드:** 사진(없으면 이니셜), 이메일, LinkedIn, Google Scholar, 연구실 링크, 현지 시각, 언어
-- **본문:** About(+ Research Interests) · Education · Research Experience · Publications · Honors & Awards · Skills
-- 비워둔 항목·섹션은 화면과 상단 메뉴에서 자동으로 사라집니다.
+## 수정 위치
+- 본문(소개, News, Experience, 논문, 수상, 스킬): `_pages/about.md`
+- 이름·연락처·링크: `_config.yml`의 `author:` 블록
+- 상단 메뉴: `_data/navigation.yml`
+- 논문 썸네일: `images/pubs/` (파일 이름 그대로 PNG/SVG 교체, 비율 16:9 권장)
+- 프로필 사진: `images/profile.jpg`
 
-## 주요 기능
-- UNIST 색상(Navy `#001B54`, Emerald `#44C1C4`) 기본 적용, `_config.yml`의 `accent`로 다른 색 선택 가능
-- 라이트/다크 모드 (OS 설정 자동 감지 + 버튼 전환)
-- 상단 고정 메뉴, 현재 보고 있는 섹션 강조
-- 논문: 내 이름 밑줄 강조, Conference/Journal 필터, `Accepted` 표시, PDF·Code·DOI 버튼
-- 모바일 화면 대응, 인쇄 버튼으로 A4 PDF 저장
-- 별도 플러그인이 없어 GitHub Pages가 그대로 빌드
+## Google Scholar 인용 수 자동 표시 (선택)
+저장소 Settings → Secrets and variables → Actions → New repository secret
+- Name: `GOOGLE_SCHOLAR_ID`, Value: `7N8EjwQAAAAJ`
 
----
-
-## 내 CV로 만들기 (따라하기)
-
-### 1. 저장소 복사
-1. 이 저장소 오른쪽 위 **Fork**를 누릅니다.
-2. Fork한 저장소의 **Settings → General → Repository name**을 `내아이디.github.io` 로 바꿉니다.
-   → 사이트 주소가 `https://내아이디.github.io` 가 됩니다.
-
-> 다른 이름(예: `cv`)으로 하면 주소는 `https://내아이디.github.io/cv` 이고,
-> `_config.yml`의 `baseurl`을 `"/cv"` 로 바꿔야 CSS와 사진이 제대로 나옵니다.
-
-### 2. 내 정보로 바꾸기
-| 파일 | 할 일 |
-|---|---|
-| `_data/data.yml` | 이름, 연락처, 학력, 논문, 수상, 스킬 등 **모든 내용** |
-| `assets/images/profile.jpg` | 내 사진으로 교체 (정사각형 권장, 400×400 정도) |
-| `_config.yml` | `url`을 내 사이트 주소로, 원하면 `accent`(색상) 변경 |
-
-`data.yml` 작성 요령:
-- 논문: `highlight`에 논문에 표기된 내 이름을 그대로 적으면 저자 목록에서 강조됩니다.
-- 출판 전 논문은 `status: Accepted`를 붙이고, 출판되면 그 줄만 지우면 됩니다.
-- LinkedIn·Google Scholar는 아이디만 적어도 되고 전체 주소를 적어도 됩니다.
-  (Scholar 아이디는 프로필 주소의 `user=` 뒤 값)
-
-### 3. GitHub Pages 켜기
-저장소 **Settings → Pages**에서 Source를 `Deploy from a branch`, Branch를 `main` / `(root)`로 선택 후 Save.
-1~2분 뒤 사이트가 열립니다. 이후에는 push할 때마다 자동으로 갱신됩니다.
-
-### 서버/PC에서 git으로 수정하는 경우
-```bash
-git clone https://github.com/내아이디/내아이디.github.io.git
-cd 내아이디.github.io
-# _data/data.yml 수정 후
-git add -A && git commit -m "Update CV" && git push
-```
-
-### 내 컴퓨터에서 미리보기 (선택)
-```bash
-bundle install
-bundle exec jekyll serve   # http://localhost:4000
-```
-
-## 설정 요약
-| 위치 | 항목 |
-|---|---|
-| `_config.yml` | `accent`(unist·indigo·blue·teal·green·orange·rose·violet·slate), `color_mode`, `sidebar_position`, `animations`, `analytics` |
-| `_data/data.yml` | 모든 이력 내용 |
-| `assets/css/main.css` | 디자인 (색상 토큰은 파일 위쪽 `:root`) |
+## CV (Jake's Resume 양식)
+- 원본: `cv/cv.tex` (Overleaf에 그대로 붙여 넣어도 컴파일됩니다)
+- 사이트에 연결된 PDF: `files/Geonhyeong_Park_CV.pdf` — 수정 후 이 파일만 새 PDF로 교체

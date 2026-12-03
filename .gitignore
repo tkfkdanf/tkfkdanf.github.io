@@ -1,7 +1,13 @@
 _site/
-.sass-cache/
-.jekyll-cache/
-.jekyll-metadata
-.bundle/
-vendor/
+push.sh
+.DS_Store
+test.json
+AGENTS.md
+.agents/
+.claude/
+ref_xjx.png
 Gemfile.lock
+.bundle/
+bundle/
+# Ignore Bundler dependencies, not vendored theme source files.
+/vendor/

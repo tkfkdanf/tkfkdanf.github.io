@@ -1,0 +1,182 @@
+%-------------------------
+% Resume in Latex
+% Author : Jake Gutierrez
+% Based off of: https://github.com/sb2nov/resume
+% License : MIT
+% Content: Geonhyeong Park
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+
+%----------FONT OPTIONS----------
+% sans-serif
+% \usepackage[sfdefault]{FiraSans}
+% \usepackage[sfdefault]{roboto}
+% \usepackage[sfdefault]{noto-sans}
+% \usepackage[default]{sourcesanspro}
+
+% serif
+% \usepackage{CormorantGaramond}
+% \usepackage{charter}
+
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+    \textbf{\Huge \scshape Geonhyeong Park} \\ \vspace{3pt}
+    \small Ulsan, Republic of Korea $|$
+    \href{mailto:gh.park@unist.ac.kr}{\underline{gh.park@unist.ac.kr}} $|$
+    \href{https://tkfkdanf.github.io}{\underline{tkfkdanf.github.io}} $|$
+    \href{https://www.linkedin.com/in/geonhyeong-park-486439396}{\underline{linkedin.com/in/geonhyeong-park}} $|$
+    \href{https://scholar.google.com/citations?user=7N8EjwQAAAAJ}{\underline{Google Scholar}}
+\end{center}
+
+%-----------RESEARCH INTERESTS-----------
+\section{Research Interests}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{Physical design for 3D ICs, Clock Tree Synthesis (CTS), AI for Electronic Design Automation (EDA)}}
+ \end{itemize}
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Ulsan National Institute of Science and Technology (UNIST)}{Ulsan, Korea}
+      {M.S.--Ph.D. Integrated Program in Electrical Engineering (Advisor: Prof. Heechun Park)}{Mar. 2025 -- Present}
+    \resumeSubheading
+      {Myongji University}{Yongin, Korea}
+      {B.S. in Electrical Engineering}{Mar. 2019 -- Feb. 2025}
+  \resumeSubHeadingListEnd
+
+%-----------EXPERIENCE-----------
+\section{Research Experience}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Undergraduate Visiting Researcher}{Sep. 2024 -- Feb. 2025}
+      {Semiconductor Design Automation (SeDA) Lab, UNIST (Advisor: Prof. Heechun Park)}{Ulsan, Korea}
+  \resumeSubHeadingListEnd
+
+%-----------PUBLICATIONS-----------
+\section{Publications}
+  \resumeSubHeadingListStart
+    \resumeProjectHeading{\textbf{International Conference}}{}
+      \resumeItemListStart
+        \resumeItem{[C3] \textbf{Geonhyeong Park}, Ikkyum Kim, and Heechun Park, ``A Comprehensive Clock Tree Synthesis with Useful Skew for 3D ICs,'' \emph{IEEE/ACM Asia and South Pacific Design Automation Conference (ASP-DAC)}, 2027. \textit{(Accepted)}}
+        \resumeItem{[C2] \textbf{Geonhyeong Park} and Heechun Park, ``True-3D Clock Tree Synthesis: Exploring the 3D Design Space,'' \emph{IEEE International Conference on Computer Design (ICCD)}, 2026. \textbf{(Most Popular Poster)}}
+        \resumeItem{[C1] Ikkyum Kim, \textbf{Geonhyeong Park}, and Heechun Park, ``BS-CSO: Backside-Assisted Clock-Signal Co-Optimization Framework,'' \emph{ACM/IEEE International Symposium on Low Power Electronics and Design (ISLPED)}, 2026. \href{https://doi.org/10.1145/3816440.3818562}{\underline{[DOI]}}}
+      \resumeItemListEnd
+    \resumeProjectHeading{\textbf{Journal}}{}
+      \resumeItemListStart
+        \resumeItem{[J1] Kijung Kong, Junhwan Choi, \textbf{Geonhyeong Park}, Seungmin Baek, Sungeun Ju, and Yongsu Han, ``Insulated Gate Bipolar Transistor Junction Temperature Estimation Technology for Traction Inverters Using a Thermal Model,'' \emph{Electronics}, vol. 14, no. 5, 999, 2025. \href{https://doi.org/10.3390/electronics14050999}{\underline{[DOI]}}}
+      \resumeItemListEnd
+    \resumeProjectHeading{\textbf{Domestic Conference}}{}
+      \resumeItemListStart
+        \resumeItem{[D2] Kijung Kong, \textbf{Geonhyeong Park}, and Heechun Park, ``Timing-Driven Hierarchical Gate Sizing with Reinforcement Learning,'' \emph{Korean Conference on Semiconductors (KCS)}, 2026.}
+        \resumeItem{[D1] \textbf{Geonhyeong Park} and Heechun Park, ``Efficient 3D IC CTS Flow with Commercial EDA Tools,'' \emph{Korean Conference on Semiconductors (KCS)}, 2025.}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+%-----------AWARDS-----------
+\section{Honors \& Awards}
+  \resumeSubHeadingListStart
+    \resumeProjectHeading{\textbf{Most Popular Poster}, IEEE International Conference on Computer Design (ICCD 2026)}{Nov. 2026}
+    \resumeProjectHeading{\textbf{NRF Master's Student Research Grant}, National Research Foundation of Korea (1-year project)}{Sep. 2026}
+  \resumeSubHeadingListEnd
+
+%-----------SKILLS-----------
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{EDA Tools}{: Cadence Innovus, Cadence Genus, Synopsys ICC2, Synopsys PrimeTime} \\
+     \textbf{Programming}{: Python, C/C++, Tcl} \\
+     \textbf{Tools \& OS}{: Linux, Git} \\
+     \textbf{Languages}{: Korean (Native), English (Intermediate)}
+    }}
+ \end{itemize}
+
+\end{document}

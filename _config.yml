@@ -1,28 +1,262 @@
-# 모든 이력 내용은 _data/data.yml 에서 수정합니다.
+locale                   : "en-US"
+title                    : "Geonhyeong Park"
+title_separator          : "-"
+name                     : "Geonhyeong Park"
+description              : &description "M.S.–Ph.D. student at UNIST SeDA Lab. Physical design for 3D ICs, clock tree synthesis, and AI for EDA."
+url                      : "https://tkfkdanf.github.io"
+baseurl                  : ""
+repository               : "tkfkdanf/tkfkdanf.github.io"
+google_scholar_stats_use_cdn : true
+github:
+  url: "https://tkfkdanf.github.io"
 
-# Site Settings
-title: Curriculum Vitae
-url: "https://tkfkdanf.github.io"
-baseurl: "" # 저장소 이름으로 배포하면 '/저장소이름' 으로 변경
-description: A modern, data-driven resume theme for Jekyll
-lang: ko
+author:
+  avatar           : "profile.jpg"
+  name             : "Geonhyeong Park"
+  pronouns         :
+  bio              : "M.S.–Ph.D. Student, Electrical Engineering, UNIST"
+  location         : "Ulsan, Republic of Korea"
+  employer         : "SeDA Lab, UNIST"
+  uri              : "https://sites.google.com/view/unist-seda"
+  email            : "gh.park@unist.ac.kr"
 
-# Theme
-accent: unist         # unist | indigo | blue | teal | green | orange | rose | violet | slate
-color_mode: light     # light | dark | auto(OS 설정 따름) — 방문자가 버튼으로 바꿀 수 있음
-sidebar_position: left # left | right
-animations: true      # 스크롤 시 섹션 등장 애니메이션
+  arxiv            :
+  googlescholar    : "https://scholar.google.com/citations?user=7N8EjwQAAAAJ"
+  impactstory      :
+  orcid            :
+  semantic         :
+  pubmed           :
+  researchgate     :
 
-# Analytics (Google Analytics 4 측정 ID, 비워두면 비활성화)
+  bitbucket        :
+  codepen          :
+  dribbble         :
+  github           : "tkfkdanf"
+  kaggle           :
+  stackoverflow    :
+
+  WeChat           :
+  linkedin         : "geonhyeong-park-486439396"
+  bilibili         :
+  twitter          :
+  youtube          :
+  zhihu            :
+  XiaoHongShu      :
+
+teaser                   :
+breadcrumbs              : false
+words_per_minute         : 160
+future                   : true
+read_more                : "disabled"
+talkmap_link             : false
+
+comments:
+  provider               :
+  disqus:
+    shortname            :
+  discourse:
+    server               :
+  facebook:
+    appid                :
+    num_posts            :
+    colorscheme          :
+
+staticman:
+  allowedFields          : ['name', 'email', 'url', 'message']
+  branch                 : "gh-pages"
+  commitMessage          : "New comment."
+  filename               : comment-{@timestamp}
+  format                 : "yml"
+  moderation             : true
+  path                   : "_data/comments/{options.slug}"
+  requiredFields         : ['name', 'email', 'message']
+  transforms:
+    email                : "md5"
+  generatedFields:
+    date:
+      type               : "date"
+      options:
+        format           : "iso8601"
+
+atom_feed:
+  hide                   : false
+  path                   :
+
+google_site_verification :
+bing_site_verification   :
+alexa_site_verification  :
+yandex_site_verification :
+
+twitter:
+  username               : &twitter
+facebook:
+  username               :
+  app_id                 :
+  publisher              :
+og_image                 :
+social:
+  type                   :
+  name                   :
+  links                  : []
+
 analytics:
+  provider               : false
+  google:
+    tracking_id          :
 
-# Build settings
+include:
+  - .htaccess
+  - _pages
+  - files
+
+exclude:
+  - docs
+  - cv
+  - google_scholar_crawler
+  - AGENTS.md
+  - CLAUDE.md
+  - Gemfile.lock
+  - package-lock.json
+  - pnpm-lock.yaml
+  - "*.sublime-project"
+  - "*.sublime-workspace"
+  - .asset-cache
+  - .bundle
+  - .jekyll-assets-cache
+  - .sass-cache
+  - CHANGELOG
+  - Capfile
+  - Gemfile
+  - Gruntfile.js
+  - LICENSE
+  - README
+  - Rakefile
+  - assets/js/_main.js
+  - assets/js/plugins
+  - assets/js/vendor
+  - config
+  - gulpfile.js
+  - log
+  - node_modules
+  - package.json
+  - tmp
+  - vendor
+
+keep_files:
+  - .git
+  - .svn
+
+encoding: "utf-8"
+markdown_ext: "markdown,mkdown,mkdn,mkd,md"
+
 markdown: kramdown
+highlighter: rouge
+lsi: false
+excerpt_separator: "\n\n"
+incremental: false
+
 kramdown:
   input: GFM
-encoding: "utf-8"
-exclude:
-  - README.md
-  - Gemfile
-  - Gemfile.lock
-  - vendor
+  hard_wrap: false
+  auto_ids: true
+  footnote_nr: 1
+  entity_output: as_char
+  toc_levels: 1..6
+  smart_quotes: lsquo,rsquo,ldquo,rdquo
+  enable_coderay: false
+
+collections:
+  teaching:
+    output: true
+    permalink: /:collection/:path/
+  publications:
+    output: true
+    permalink: /:collection/:path/
+  portfolio:
+    output: true
+    permalink: /:collection/:path/
+  talks:
+    output: true
+    permalink: /:collection/:path/
+
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: single
+      author_profile: true
+      read_time: true
+      comments: true
+      share: true
+      related: true
+  - scope:
+      path: ""
+      type: pages
+    values:
+      layout: single
+      author_profile: true
+  - scope:
+      path: ""
+      type: teaching
+    values:
+      layout: single
+      author_profile: true
+      share: true
+      comments: true
+  - scope:
+      path: ""
+      type: publications
+    values:
+      layout: single
+      author_profile: true
+      share: true
+      comments: true
+  - scope:
+      path: ""
+      type: portfolio
+    values:
+      layout: single
+      author_profile: true
+      share: true
+      comment: true
+  - scope:
+      path: ""
+      type: talks
+    values:
+      layout: talk
+      author_profile: true
+      share: true
+
+sass:
+  sass_dir: _sass
+  style: compressed
+
+permalink: /:categories/:title/
+timezone: Asia/Shanghai
+
+plugins:
+  - jekyll-paginate
+  - jekyll-sitemap
+  - jekyll-gist
+  - jekyll-feed
+  - jekyll-redirect-from
+
+whitelist:
+  - jekyll-paginate
+  - jekyll-sitemap
+  - jekyll-gist
+  - jekyll-feed
+  - jemoji
+
+category_archive:
+  type: liquid
+  path: /categories/
+tag_archive:
+  type: liquid
+  path: /tags/
+
+compress_html:
+  clippings: all
+  ignore:
+    envs: development

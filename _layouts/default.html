@@ -1,22 +1,31 @@
-<!DOCTYPE html>
-<html lang="{{ site.lang | default: 'en' }}" data-accent="{{ site.accent | default: 'indigo' }}" data-mode="{{ site.color_mode | default: 'auto' }}">
-{% include head.html %}
-<body class="sidebar-{{ site.sidebar_position | default: 'left' }}{% if site.animations != false %} has-anim{% endif %}">
-  <a class="skip-link" href="#main">Skip to content</a>
+---
+layout: compress
+---
 
-  {% include topbar.html %}
+{% include base_path %}
 
-  <div class="layout">
-    {% include sidebar.html %}
+<!doctype html>
+<html lang="{{ site.locale | slice: 0,2 }}" class="no-js">
+  <head>
+    {% include head.html %}
+    {% include head/custom.html %}
+  </head>
 
-    <main class="main" id="main">
-      {{ content }}
-    </main>
-  </div>
+  <body>
 
-  {% include footer.html %}
+    {% include browser-upgrade.html %}
+    {% include masthead.html %}
 
-  <script src="{{ '/assets/js/main.js' | relative_url }}" defer></script>
-  {% if site.analytics %}{% include analytics.html %}{% endif %}
-</body>
+    {{ content }}
+
+    <div class="page__footer">
+      <footer>
+        {% include footer/custom.html %}
+        {% include footer.html %}
+      </footer>
+    </div>
+
+    {% include scripts.html %}
+
+  </body>
 </html>

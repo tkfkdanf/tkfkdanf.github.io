@@ -1,0 +1,18 @@
+main:
+  - title: "News"
+    url: "/#news"
+
+  - title: "Experience"
+    url: "/#experience"
+
+  - title: "Pub"
+    url: "/#publications"
+
+  - title: "Awards"
+    url: "/#honors-and-awards"
+
+  - title: "Skills"
+    url: "/#skills"
+
+  - title: "CV"
+    url: "/files/Geonhyeong_Park_CV.pdf"
