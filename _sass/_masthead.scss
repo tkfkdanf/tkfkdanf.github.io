@@ -56,3 +56,24 @@
     font-weight: 700;
   }
 }
+@font-face {
+  font-family: 'Caveat';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url('../fonts/caveat/caveat-latin-700-normal.woff2') format('woff2'),
+       url('../fonts/caveat/caveat-latin-700-normal.woff') format('woff');
+}
+
+.greedy-nav a.site-brand {
+  display: inline-block;
+  padding: 0.45rem 0 0;
+  line-height: 1;
+}
+
+.site-brand__name {
+  font-family: 'Caveat', cursive;
+  font-size: 20px;
+  font-weight: 700;
+  color: #7B1E3A;
+}
