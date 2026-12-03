@@ -9,7 +9,7 @@ redirect_from:
 ---
 
 <span id="about-me"></span>
-<h1 class="main-heading">Hello, nice to meet you! <span class="wave" aria-hidden="true">👋</span></h1>
+<h1 class="main-heading">Thank you for visiting my homepage! <span class="bow" aria-hidden="true">🙇</span></h1>
 <p class="main-subheading">Physical Design · 3D ICs · Clock Tree Synthesis · AI for EDA</p>
 
 I'm an integrated M.S.–Ph.D. student in Electrical Engineering at the [Ulsan National Institute of Science and Technology (UNIST)](https://www.unist.ac.kr), working with Prof. Heechun Park in the [Semiconductor Design Automation (SeDA) Lab](https://sites.google.com/view/unist-seda). I received my B.S. in Electrical Engineering from [Myongji University](https://www.mju.ac.kr) in 2025.
@@ -22,13 +22,13 @@ News
 <div class="news-box">
   <ul class="news-list">
     <li><span class="news-date"><em>2026.11</em></span> 🏆 Our ICCD 2026 paper, "True-3D Clock Tree Synthesis: Exploring the 3D Design Space," was selected as one of the <strong>Most Popular Posters</strong>!</li>
-    <li><span class="news-date"><em>2026.09</em></span> 🏆 Selected for the NRF Master's Student Research Grant (1-year project).</li>
-    <li><span class="news-date"><em>2026</em></span> 🎉🎉 One paper accepted by <strong>ASP-DAC 2027</strong>.</li>
-    <li><span class="news-date"><em>2026</em></span> 🎉🎉 One paper accepted by <strong>ICCD 2026</strong>.</li>
-    <li><span class="news-date"><em>2026</em></span> 🎉🎉 One paper accepted by <strong>ISLPED 2026</strong>.</li>
+    <li><span class="news-date"><em>2026.09</em></span> 🔬 Awarded a 1-year research project funded by the <strong>National Research Foundation of Korea (NRF)</strong>.</li>
+    <li><span class="news-date"><em>2026</em></span> 🎉 One paper accepted by <strong>ASP-DAC 2027</strong>.</li>
+    <li><span class="news-date"><em>2026</em></span> 🎉 One paper accepted by <strong>ICCD 2026</strong>.</li>
+    <li><span class="news-date"><em>2026</em></span> 🎉 One paper accepted by <strong>ISLPED 2026</strong>.</li>
     <li><span class="news-date"><em>2026</em></span> 📝 One paper at <strong>KCS 2026</strong>.</li>
     <li><span class="news-date"><em>2025.03</em></span> 🎓 Joined the SeDA Lab at UNIST as an M.S.–Ph.D. student.</li>
-    <li><span class="news-date"><em>2025.03</em></span> 🎉🎉 One journal paper published in <strong>Electronics</strong>.</li>
+    <li><span class="news-date"><em>2025.03</em></span> 🎉 One journal paper published in <strong>Electronics</strong>.</li>
     <li><span class="news-date"><em>2025</em></span> 📝 One paper at <strong>KCS 2025</strong>.</li>
   </ul>
 </div>
@@ -84,7 +84,7 @@ Publications
     <div>
       <strong>A Comprehensive Clock Tree Synthesis with Useful Skew for 3D ICs</strong><br>
       <i style="font-size: 13px;"><a href="{{ site.url }}" target="_blank"><strong>Geonhyeong Park</strong></a>, Ikkyum Kim, Heechun Park.</i><br>
-      <b><i style="color:#1B8A8D;">ASP-DAC 2027 &nbsp;</i></b> <em>(Accepted)</em>
+      <b><i style="color:#9B2D4A;">ASP-DAC 2027 &nbsp;</i></b> <em>(Accepted)</em>
     </div>
   </div>
 </div>
@@ -97,7 +97,7 @@ Publications
     <div>
       <strong>True-3D Clock Tree Synthesis: Exploring the 3D Design Space</strong><br>
       <i style="font-size: 13px;"><a href="{{ site.url }}" target="_blank"><strong>Geonhyeong Park</strong></a>, Heechun Park.</i><br>
-      <b><i style="color:#1B8A8D;">ICCD 2026 &nbsp;</i></b> <b style="color:#B8860B;">🏆 Most Popular Poster</b>
+      <b><i style="color:#9B2D4A;">ICCD 2026 &nbsp;</i></b> <b style="color:#B8860B;">🏆 Most Popular Poster</b>
     </div>
   </div>
 </div>
@@ -110,7 +110,7 @@ Publications
     <div>
       <strong>BS-CSO: Backside-Assisted Clock-Signal Co-Optimization Framework</strong><br>
       <i style="font-size: 13px;">Ikkyum Kim, <a href="{{ site.url }}" target="_blank"><strong>Geonhyeong Park</strong></a>, Heechun Park.</i><br>
-      <b><i style="color:#1B8A8D;">ISLPED 2026 &nbsp;</i></b>
+      <b><i style="color:#9B2D4A;">ISLPED 2026 &nbsp;</i></b>
       <a href="https://doi.org/10.1145/3816440.3818562"><em>[paper]</em></a>
     </div>
   </div>
@@ -126,7 +126,7 @@ Publications
     <div>
       <strong>Insulated Gate Bipolar Transistor Junction Temperature Estimation Technology for Traction Inverters Using a Thermal Model</strong><br>
       <i style="font-size: 13px;">Kijung Kong, Junhwan Choi, <a href="{{ site.url }}" target="_blank"><strong>Geonhyeong Park</strong></a>, Seungmin Baek, Sungeun Ju, Yongsu Han.</i><br>
-      <b><i style="color:#1B8A8D;">Electronics, Vol. 14, No. 5, 999, 2025 &nbsp;</i></b>
+      <b><i style="color:#9B2D4A;">Electronics, Vol. 14, No. 5, 999, 2025 &nbsp;</i></b>
       <a href="https://doi.org/10.3390/electronics14050999"><em>[paper]</em></a>
     </div>
   </div>
@@ -186,7 +186,20 @@ Publications
 Honors and Awards
 --------
 - *2026.11* &nbsp; Most Popular Poster, IEEE International Conference on Computer Design (ICCD 2026) — "True-3D Clock Tree Synthesis: Exploring the 3D Design Space" (with Heechun Park).
-- *2026.09* &nbsp; NRF Master's Student Research Grant (석사과정생연구장려금지원사업), National Research Foundation of Korea (NRF) · 1-year project.
+
+Research Projects
+--------
+<span id="-projects"></span>
+<div class="experience-container">
+  <div class="experience-card">
+    <div class="experience-info">
+      <strong>NRF Master's Student Research Grant (석사과정생연구장려금지원사업)</strong><br>
+      <em>2026.09 - Present</em><br>
+      National Research Foundation of Korea (NRF)<br>
+      <span style="color:#888;">1-year research project.</span>
+    </div>
+  </div>
+</div>
 
 Skills
 --------

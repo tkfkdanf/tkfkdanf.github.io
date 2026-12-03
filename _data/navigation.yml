@@ -5,14 +5,14 @@ main:
   - title: "Experience"
     url: "/#experience"
 
-  - title: "Pub"
+  - title: "Publications"
     url: "/#publications"
 
   - title: "Awards"
     url: "/#honors-and-awards"
 
+  - title: "Projects"
+    url: "/#research-projects"
+
   - title: "Skills"
     url: "/#skills"
-
-  - title: "CV"
-    url: "/files/Geonhyeong_Park_CV.pdf"

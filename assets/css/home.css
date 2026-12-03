@@ -41,7 +41,7 @@
       display: inline-block;
       min-width: 70px;
       font-weight: 400;
-      color: #1B8A8D;
+      color: #9B2D4A;
     }
   
     .experience-card {
@@ -73,7 +73,7 @@
     }
     .experience-info a {
         text-decoration: none;
-        color: #1B8A8D;
+        color: #9B2D4A;
     }
     .experience-container {
         display: flex;
@@ -134,9 +134,9 @@
     .pub-badge--oral {
         margin-left: 4px;
         vertical-align: 2px;
-        color: #001B54;
-        background: rgba(68, 193, 196, 0.12);
-        border-color: rgba(68, 193, 196, 0.4);
+        color: #7B1E3A;
+        background: rgba(155, 45, 74, 0.12);
+        border-color: rgba(155, 45, 74, 0.4);
     }
     .publication-card:hover {
        
@@ -144,14 +144,14 @@
     }
 
     .publication-card.featured {
-        border-color: #A9DFE0;
-        background: #EEF8F8;
-        box-shadow: 0 4px 8px rgba(68, 193, 196, 0.2);
+        border-color: #E6BFCB;
+        background: #FBF1F4;
+        box-shadow: 0 4px 8px rgba(155, 45, 74, 0.2);
         z-index: 10;
     }
 
     .publication-card.featured:hover {
-        box-shadow: 0 8px 16px rgba(68, 193, 196, 0.4); 
+        box-shadow: 0 8px 16px rgba(155, 45, 74, 0.4); 
     }
     
     /*.publication-card.non-featured {*/
@@ -179,9 +179,9 @@
     }
     
     .pub-button.active {
-        background-color: #001B54;
+        background-color: #7B1E3A;
         color: white;
-        border-color: #001B54;
+        border-color: #7B1E3A;
     }
 
       .publication-view[hidden] {
@@ -195,7 +195,7 @@
         margin-bottom: 24px;
         scroll-behavior: smooth;
         scrollbar-width: thin;
-        scrollbar-color: rgba(0, 27, 84, 0.35) rgba(238, 248, 248, 0.7);
+        scrollbar-color: rgba(123, 30, 58, 0.35) rgba(251, 241, 244, 0.7);
     }
 
     #full-publications::-webkit-scrollbar {
@@ -203,17 +203,17 @@
     }
 
     #full-publications::-webkit-scrollbar-track {
-        background: rgba(238, 248, 248, 0.7);
+        background: rgba(251, 241, 244, 0.7);
         border-radius: 999px;
     }
 
     #full-publications::-webkit-scrollbar-thumb {
-        background: rgba(0, 27, 84, 0.35);
+        background: rgba(123, 30, 58, 0.35);
         border-radius: 999px;
     }
 
     #full-publications::-webkit-scrollbar-thumb:hover {
-        background: rgba(0, 27, 84, 0.55);
+        background: rgba(123, 30, 58, 0.55);
     }
   
     .full-publication-list {
@@ -233,9 +233,9 @@
         margin-right: 6px;
         padding: 2px 8px;
         border-radius: 999px;
-        border: 1px solid rgba(68, 193, 196, 0.6);
-        background: #EEF8F8;
-        color: #13676A;
+        border: 1px solid rgba(155, 45, 74, 0.6);
+        background: #FBF1F4;
+        color: #6E1A33;
         font-size: 11px;
         font-weight: 650;
         line-height: 1.35;
@@ -266,7 +266,7 @@
     }
 
     .pub-list-note {
-        color: #1B8A8D;
+        color: #9B2D4A;
         font-style: italic;
         font-weight: 650;
     }
@@ -277,12 +277,12 @@
 
     .pub-list-links a {
         margin-left: 4px;
-        color: #1B8A8D !important;
+        color: #9B2D4A !important;
         font-weight: 600;
     }
 
       .pub-list-links a:hover {
-        color: #13676A !important;
+        color: #6E1A33 !important;
     }
 
     /* Projects cards: keep styles independent from publications */
@@ -366,37 +366,40 @@
             text-align: center;
             font-size: 2.6em;
             font-weight: 700;
-            color: #001B54;
+            color: #7B1E3A;
             margin: 0.3em 0 0.1em;
         }
-        .main-heading .wave {
+        .main-heading .bow {
             display: inline-block;
-            transform-origin: 70% 70%;
-            animation: wave-hand 2.4s ease-in-out infinite;
+            transform-origin: 50% 100%;
+            animation: bow 3s ease-in-out infinite;
         }
-        @keyframes wave-hand {
-            0%, 60%, 100% { transform: rotate(0deg); }
-            10%, 30% { transform: rotate(16deg); }
-            20%, 40% { transform: rotate(-8deg); }
-            50% { transform: rotate(10deg); }
+        @keyframes bow {
+            0%, 50%, 100% { transform: translateY(0) rotate(0deg); }
+            15%, 35% { transform: translateY(4px) rotate(12deg); }
+        }
+        .main-heading .thanks {
+            display: block;
+            font-size: 0.62em;
+            margin-top: 0.15em;
         }
         @media (prefers-reduced-motion: reduce) {
-            .main-heading .wave { animation: none; }
+            .main-heading .bow { animation: none; }
         }
         .main-subheading {
             text-align: center;
-            color: #1B8A8D;
+            color: #9B2D4A;
             font-size: 1em;
             font-weight: 600;
             margin: 0 0 1.4em;
         }
         div.markdown-body a,a {
             text-decoration: none !important;
-            color: #1B8A8D;
+            color: #9B2D4A;
             transition: all 0.3s ease;
         }
         div.markdown-body a:hover, a:hover {
-            color: #001B54;
+            color: #5C1027;
             text-decoration: underline;
         }
 
